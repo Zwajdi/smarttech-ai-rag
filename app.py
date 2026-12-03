@@ -325,7 +325,7 @@ with col2:
     # Consultation du document de référence
     st.link_button(
         "📄 Consult SmartTech Policies",
-        "https://github.com/Zwajdi/smarttech-ai-rag/blob/main/customer_support_arabic_full.pdf",
+        "https://drive.google.com/file/d/1GOCyIgtqjldOGjxgWOBND2D_P47oHdMU/view?usp=sharing",
         use_container_width=True
     )
 
