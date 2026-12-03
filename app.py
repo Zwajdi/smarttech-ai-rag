@@ -338,7 +338,7 @@ for message in st.session_state.messages:
 
     with st.chat_message(
         message["role"],
-        avatar="✦" if message["role"] == "assistant" else "👤"
+        avatar="🤖" if message["role"] == "assistant" else "👤"
     ):
         st.markdown(message["content"])
 
@@ -357,7 +357,7 @@ if question:
         st.markdown(question)
 
     # Génération et affichage de la réponse
-    with st.chat_message("assistant", avatar="✦"):
+    with st.chat_message("assistant", avatar="🤖"):
 
         with st.spinner("SmartTech AI..."):
 
