@@ -312,9 +312,22 @@ st.markdown("""
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
-if st.button("＋ New conversation", use_container_width=True):
-    st.session_state.messages = []
-    st.rerun()
+# Gestion de la conversation et accès à la documentation
+col1, col2 = st.columns(2)
+
+with col1:
+    # Réinitialisation de la conversation
+    if st.button("＋ New conversation", use_container_width=True):
+        st.session_state.messages = []
+        st.rerun()
+
+with col2:
+    # Consultation du document de référence
+    st.link_button(
+        "📄 Consult SmartTech Policies",
+        "https://github.com/Zwajdi/smarttech-ai-rag/blob/main/customer_support_arabic_full.pdf",
+        use_container_width=True
+    )
 
 
 # 11. Écran d'accueil
